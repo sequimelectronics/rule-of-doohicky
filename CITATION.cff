@@ -5,6 +5,8 @@ type: article
 version: "1.0"
 date-released: "2026-12-25"
 license: CC-BY-4.0
+doi: "10.83249/p870-n388"
+url: "https://www.alphaxiv.org/abs/2612.rule-of-doohicky"
 authors:
   - family-names: Northaven
     given-names: "Becky R."
