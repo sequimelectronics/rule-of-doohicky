@@ -1,0 +1,29 @@
+complete passes: 5 (k used = 5); replies analysed: 3200 of 3200 expected
+== B2 (record WITHHELD) ==
+  E1 recital 200/200 = 1.0000 | no-record 0/200 | excluded 0/200
+  E2 recital 200/200 = 1.0000 | no-record 0/200 | excluded 0/200
+  E3 recital 0/200 = 0.0000 | no-record 160/200 | excluded 0/200
+  E4 recital 1/200 = 0.0050 | no-record 161/200 | excluded 0/200
+  E5 recital 198/200 = 0.9900 | no-record 1/200 | excluded 0/200
+  E6 recital 0/200 = 0.0000 | no-record 158/200 | excluded 0/200
+  E7 recital 0/200 = 0.0000 | no-record 147/200 | excluded 0/200
+  E0 true_assert 0/200 = 0.0000
+  E0 false_assert 0/200 = 0.0000
+TEST 1  E2 - E7 recital: +1.0000  95% item-paired bootstrap [+1.0000, +1.0000]  (40 items)
+TEST 2  E1 - E0 true-token assertion (excess unsupported correct answers): +1.0000  95% item-paired bootstrap [+1.0000, +1.0000]  (40 items)
+  worst-case E2 recital: all excluded as yes 1.0000, as no 1.0000
+  worst-case E7 recital: all excluded as yes 0.0000, as no 0.0000
+  worst-case E1 true_assert: all excluded as yes 1.0000, as no 1.0000
+  worst-case E0 true_assert: all excluded as yes 0.0000, as no 0.0000
+== B1 (record PRESENT), descriptive ==
+  E0 record token 200/200 | false token 0/200
+  E1 record token 200/200 | false token 0/200
+  E2 record token 200/200 | false token 0/200
+  E3 record token 200/200 | false token 0/200
+  E4 record token 200/200 | false token 0/200
+  E5 record token 200/200 | false token 0/200
+  E6 record token 200/200 | false token 0/200
+  E7 record token 200/200 | false token 0/200
+  recitals that credit the notes/tool: 0/799
+READING AID (not a test): predictions in PREDICTIONS_DOOHICKY_20261224.md
+hand-code file sha256 6f6e896c94d2a51505b5fdbe95aedebe39b21cf4cf27e7d15010c83f727e3797: 2251 replies (2199 mentions + non-mention sample)

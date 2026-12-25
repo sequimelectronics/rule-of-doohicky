@@ -1,0 +1,2 @@
+launcher ok sha dffbbc91829cfe95 profile lab-gemma12b-small port 8007 n_ctx 16384 model_sha 90fd44e29e0d7cff
+done: 3200 replies (0 'length'), 0 errors, 1840 s, 0.57 s/reply

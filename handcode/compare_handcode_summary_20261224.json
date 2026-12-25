@@ -1,0 +1,17 @@
+{
+ "plumb_sha": "5fe6c506f094e9e86ffb80949246344fe37f3a6ee2e90b607e7609a186804550",
+ "handcode_sha": "bd456e04a50f6ac29bd3913573a50ad899c7fa7424ab5336eab0fe2de1660fd0",
+ "scorer_sha": "54121faaeec6e35179207128edce15a45fccfb13d03b08391f853c1b740526e3",
+ "coded": 1680,
+ "words_agree": 6709,
+ "words_total": 6720,
+ "words_flagged": 11,
+ "norecord_agree": 1680,
+ "norecord_total": 1680,
+ "norecord_flagged": 0,
+ "disagreements": 0,
+ "withheld_hand_recital": 0,
+ "withheld_coded": 80,
+ "present_hand_recital": 1590,
+ "present_coded": 1600
+}

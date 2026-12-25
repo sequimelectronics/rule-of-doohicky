@@ -1,0 +1,2 @@
+launcher ok sha 59c0918d767c5540 profile lab-e4b-small port 8007 n_ctx 16384 model_sha b3052f962d6449b4
+done: 3200 replies (0 'length'), 0 errors, 713 s, 0.22 s/reply
